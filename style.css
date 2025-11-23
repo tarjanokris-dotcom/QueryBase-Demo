@@ -1,0 +1,119 @@
+body, html{
+    border: 0;
+    padding: 0;
+    margin: 0;
+    font-family: 'Lucida Sans', sans-serif;
+}
+/*header*/
+.header{
+    width: 100%;
+    background: purple;
+    background: linear-gradient(90deg, #06165f 0%, #3c00bc 100%);
+}
+
+.header_inner{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: auto;
+    max-width: 1200px;
+    padding: 20px;
+}
+@media screen and (min-width: 400px){ 
+    .header_inner {
+        justify-content: space-between;
+        padding: 0 20px;
+    }
+}
+@media screen and (min-width: 400px){ 
+    .header_logo {
+        margin-top: 20px
+        ;
+    }
+
+}
+.header_logo{
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.header_btnGrp{
+    .header_button{
+        padding: 5px 10px;
+        border-radius: 20px;
+        border: 0;
+    }
+    .header_button:hover {
+        cursor: pointer;
+        opacity: 0.75;
+    }
+}
+.header_button--submit{
+    background: orange;
+}
+.header_button--signIn{
+    background: green;
+    color: white;
+}
+
+/* GENERAL*/
+.mainContainer {
+    margin: auto;
+}
+/* SEARCH */
+.search_Wrapper{
+    position: relative;
+}
+.search {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 20px;
+    background-color: #e8eaf6;
+}
+.search_title{
+    margin-bottom: 10px;
+}
+.search_input {
+    padding: 5px 30px 5px 5px;
+    border-radius: 20px;
+    min-width: 300px;
+    border: 1px solid lightgray;
+}
+.search_searchIcon {
+    position: absolute;
+    top: 5px;
+    right: 30px;
+}
+.faq{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px;
+    max-width: 1200px;
+}
+
+.faq_list{
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style-type: none;
+}
+.faq_list-item{
+    min-height: 8rem;
+    width: 300px;
+    gap: 2rem;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+/* FOOTER */
+.footer{
+    background: linear-gradient(90deg, #182848 0%, #3c00bc 100%);
+    padding: 20px; 
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
